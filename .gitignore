@@ -1,2 +1,3 @@
 script/rf-pulse/pulsos_bin/*
 script/testescod/
+script/rf-pulse/__pycache__/
