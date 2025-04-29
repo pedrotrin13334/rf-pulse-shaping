@@ -96,4 +96,3 @@ class PulseGenerator():
             return self.pulse
         
 
-from PulseClass import WindowGenerator, PulseGenerator
