@@ -40,6 +40,9 @@ class PulseGenerator():
             self.sample_rate = pulse_params["sample_rate"]
             self.duration = pulse_params["duration"]
             self.samples_num =  int(np.floor(pulse_params["sample_rate"]*pulse_params["duration"]))
+            if 'window' in pulse_params.keys():
+                window = pulse_params['window']
+                self.setup_window_parameters(window["type"],  window["length"])
 
         except Exception as error: 
             print("Pulse parameters not valid, try again")
