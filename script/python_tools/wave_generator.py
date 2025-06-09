@@ -1,7 +1,7 @@
 import numpy as np
 
 class SinCosWave:
-    def __init__(self, bit_resolution=32):
+    def __init__(self, bit_resolution=16):
         
         self.bit_resolution = bit_resolution
         self.t = np.arange(0, 1, 1/(2**bit_resolution))
