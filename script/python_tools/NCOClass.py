@@ -3,7 +3,7 @@ from script.python_tools.wave_generator import SinCosWave
 
 class NCO():
      
-    def __init__(self, bit_resolution=16):
+    def __init__(self, bit_resolution=12):
         [self.cos, self.sin] = SinCosWave(bit_resolution=bit_resolution).generate() # 
         self.current_sample_sin = 0
         self.current_sample_cos = 0
