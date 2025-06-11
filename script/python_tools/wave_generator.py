@@ -12,3 +12,5 @@ class SinCosWave:
         sin_wave = np.sin(2*np.pi * self.t)   # Componente Q
 
         return cos_wave, sin_wave
+    
+    
